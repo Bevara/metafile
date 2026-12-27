@@ -1,0 +1,56 @@
+{
+    "name": "metafile",
+    "version": "1.0.0",
+    "description": "Windows metafile reader (WMF, EMF)",
+    "filters": [
+        "metafiledmx"
+    ],
+    "help": "This filter reads the drawings of Windows, WMF and EMF, and passes them on to lunasvg as SVG.",
+    "support": [
+        "image"
+    ],
+    "sources": "https://github.com/Bevara/metafile",
+    "projects": [
+        "gpac"
+    ],
+    "filter_source": {
+        "metafiledmx": "dmx_metafile.c"
+    },
+    "extension": {
+        "wmf": "img",
+        "emf": "img"
+    },
+    "dependencies": {
+        "bevara:lunasvg": "^1.0.0"
+    },
+    "using": [
+        "mm_solver_minimal_1.0.1",
+        "mm_solver_minimal_1.0.8",
+        "mm_solver_minimal_1.0.9",
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5",
+        "mm_solver_1.0.6",
+        "mm_solver_1.0.7",
+        "mm_solver_1.0.8",
+        "mm_solver_1.0.9",
+        "mm_solver_1.0.10",
+        "mm_solver_1.0.11",
+        "mm_solver_1.0.14",
+        "mm_solver_1.0.15",
+        "mm_solver_1.0.17",
+        "mm_solver_1.0.18",
+        "mm_solver_1.0.19"
+    ],
+    "patents": {
+        "status": "royalty-free",
+        "note": "WMF and EMF are published by Microsoft ([MS-WMF], [MS-EMF]) under its Open Specifications Promise",
+        "checked": "2026-12-27"
+    },
+    "Format": [
+        "WMF",
+        "EMF"
+    ]
+}
